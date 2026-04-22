@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <title>your trip planner</title>
+</head>
+<body>
+    <form>
+        <h1>prepare for your next trip with us!</h1>
+        <p>please take a moment to fill out the form below</p>
+        <div>
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your name">
+            </div>
+        </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+            </div>
+            <div>
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+            </div>
+            <div>
+                <label for="gender">Gender</label>
+                <div>
+                    <input type="radio" id="male" name="gender" value   ="male" required>
+                    <label for="male">Male  </label>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                </div>
+            <div>
+                <label for="date">Arriving Date</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            <div>
+                <label for="date">Departure Date</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            <div>
+                <label for="file">Passport</label>
+                <input type="file" id="file" name="file" required>
+            </div>
+            <div>
+                <label for="cities">Where would you like to go?</label>
+                <select id="cities" name="cities" required>
+                    <option value="">Select a city</option>
+                    <option value="Cairo">Cairo</option>
+                    <option value="Alexandria">Alexandria</option>
+                    <option value="Aswan">Aswan</option>
+                    <option value="Luxor">Luxor</option>
+                    <option value="Sharm El-Sheikh">Sharm El-Sheikh</option>
+                    <option value="Hurgada">Hurgada</option>
+                    <option value="Dahab">Dahab</option>
+                    <option value="Siwa">Siwa</option>
+                    <option value="Fayoum">Fayoum</option>
+                    <option value="Marsa Matrouh">Marsa Matrouh</option>
+                    <option value="Taba">Taba</option>
+                    <option value="Nuweiba">Nuweiba</option>
+                    <option value="Ras Mohamed">Ras Mohamed</option>
+                </select>
+            </div>
+            <label for="services">please check on the services you are interested in:</label>
+            <div>
+                <label for="Airlines tickets">Airlines Tickets</label>
+                <input type="checkbox" id="Airlines tickets" name="Airlines tickets" value="Airlines tickets">
+                <label for="Rental cars">Rental Cars</label>
+                <input type="checkbox" id="Rental cars" name="Rental cars" value="Rental cars">
+                <label for="Hotel Accommodation">Hotel Accommodation</label>
+                <input type="checkbox" id="Hotel Accommodation" name="Hotel Accommodation" value="Hotel Accommodation">
+            </div>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

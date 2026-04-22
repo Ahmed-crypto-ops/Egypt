@@ -1,0 +1,54 @@
+html {
+    background-image: url(pyr.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+body {
+    background-color: rgba(255, 255, 255, 0.74);
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    font-family:'railway', sans-serif;
+    padding: 20px;
+    border-radius: 10px;
+}
+h1,p,h2 {
+    text-align: center;
+    margin: auto
+}
+label {
+    display:block;
+    margin: 10px 0 5px 0;
+}
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 3px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: block;
+    background-color: #fbfbfb;
+    resize: vertical;
+
+}
+input[type="checkbox"], input[type="radio"] {
+    width: auto;
+    margin-right: 10px;
+    display: block;
+}
+
+option {
+    color: black;
+    background: whitesdmoke;
+}
+select{
+        color: indigo;
+}
+input[type="submit"] {
+    background-color: blue;
+    color: white;
+}
+input[type=reset] {
+    background-color: red;
+    color: white;
+}
